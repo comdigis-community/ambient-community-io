@@ -1,0 +1,18 @@
+{
+  "name": "IO",
+  "platform": "android",
+  "edition": "COMMUNITY",
+  "version": "2026.2.19",
+  "group_id": "com.comdigis.io",
+  "artifact_id": "io-android",
+  "artifact": "IO-2026.2.19-community.aar",
+  "artifact_checksum_sha256": "60385a5fd6b10fe027640a4c66fb1f36e2d7ef5d200db88a73349567cad864f8",
+  "pom": "IO-2026.2.19-community.pom",
+  "pom_checksum_sha256": "b8b989db7eb636cbdd9d131e1b198d8c86e47aec767bbd4c2493fabc191b0547",
+  "module": "IO-2026.2.19-community.module",
+  "module_checksum_sha256": "e3dfbea4816fedfb8b52ba4483018a7e2cba099ae0817a00c4d0ef7b66d080f6",
+  "sources": "IO-2026.2.19-community-sources.jar",
+  "sources_checksum_sha256": "81e1440971dda40280163dda718c8ca5faf87525424c92bbe5864b64a1d428cf",
+  "commit": "a5ce07d",
+  "built_at_utc": "2026-08-30T05:17:22Z"
+}
