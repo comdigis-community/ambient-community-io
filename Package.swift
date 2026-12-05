@@ -35,5 +35,5 @@ let package = Package(
 )
 
 package.targets += [
-    .binaryTarget(name: "IO", url: "https://github.com/comdigis-community/IO/releases/download/2026.2.22/IO-2026.2.22-community.xcframework.zip", checksum: "69d2ca8d2c0377202f656aa6460b557e2880030ca3c9441f3dc965a5924f4aae")
+    .binaryTarget(name: "IO", url: "https://github.com/comdigis-community/ambient-community-io/releases/download/2026.2.23/IO-2026.2.23-community.xcframework.zip", checksum: "8944e89cc4eab12744083ddabb44686052f845e4a495ba62ba61c9c74b61e0ab")
 ]
