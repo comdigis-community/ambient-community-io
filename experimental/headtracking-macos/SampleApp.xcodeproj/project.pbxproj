@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		BD06450630C506670042EB76 /* IO in Frameworks */ = {isa = PBXBuildFile; productRef = BD06450530C506670042EB76 /* IO */; };
 		BD26231E2F429DA700E17C01 /* IO in Frameworks */ = {isa = PBXBuildFile; productRef = BD26231D2F429DA700E17C01 /* IO */; };
 		BD263CBC2F43C49E00E17C01 /* Foundation+.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD263CBB2F43C49E00E17C01 /* Foundation+.swift */; };
 		BD374AEE2FB861EF006A1C6F /* stem_bed_stereo.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = BD374AE72FB861EF006A1C6F /* stem_bed_stereo.mp3 */; };
@@ -61,6 +62,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				BDA780622FBAB658003FFF5C /* IO in Frameworks */,
+				BD06450630C506670042EB76 /* IO in Frameworks */,
 				BD26231E2F429DA700E17C01 /* IO in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -154,6 +156,7 @@
 			packageProductDependencies = (
 				BD26231D2F429DA700E17C01 /* IO */,
 				BDA780612FBAB658003FFF5C /* IO */,
+				BD06450530C506670042EB76 /* IO */,
 			);
 			productName = SampleApp;
 			productReference = BD8C600B2E0CDC010050AB5C /* SampleApp.app */;
@@ -184,7 +187,7 @@
 			mainGroup = BD8C60022E0CDC010050AB5C;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				BDA780602FBAB658003FFF5C /* XCLocalSwiftPackageReference "../../../IO" */,
+				BD06450430C506670042EB76 /* XCRemoteSwiftPackageReference "ambient-community-io" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BD8C600C2E0CDC010050AB5C /* Products */;
@@ -435,14 +438,23 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		BDA780602FBAB658003FFF5C /* XCLocalSwiftPackageReference "../../../IO" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../../IO;
+/* Begin XCRemoteSwiftPackageReference section */
+		BD06450430C506670042EB76 /* XCRemoteSwiftPackageReference "ambient-community-io" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/comdigis-community/ambient-community-io.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2026.2.24;
+			};
 		};
-/* End XCLocalSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		BD06450530C506670042EB76 /* IO */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BD06450430C506670042EB76 /* XCRemoteSwiftPackageReference "ambient-community-io" */;
+			productName = IO;
+		};
 		BD26231D2F429DA700E17C01 /* IO */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = IO;
