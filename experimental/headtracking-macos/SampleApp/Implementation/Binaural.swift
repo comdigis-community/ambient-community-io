@@ -136,7 +136,7 @@ private extension BinauralCoordinator {
     }
 
     func stopAllSources() {
-        bedSource.stop(after: .zero, reset: true)
+        bedSource.stop(after: .zero)
         objectSources.forEach {
             $0.stop(after: .zero)
             $0.seek(to: .zero)
